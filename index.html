@@ -882,36 +882,8 @@
       border: 1px solid var(--slate-200);
       border-top: 3px solid var(--accent);
       border-radius: var(--radius-lg);
-      padding: 14px;
+      padding: 26px;
       box-shadow: var(--shadow-md);
-      overflow: hidden;
-    }
-
-    .gform-embed {
-      width: 100%;
-      min-height: 760px;
-      border: 0;
-      display: block;
-      background: var(--white);
-    }
-
-    .gform-fallback {
-      margin-top: 12px;
-      padding: 12px 14px 4px;
-      border-top: 1px solid var(--slate-200);
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      font-size: 0.82rem;
-      color: var(--slate-500);
-    }
-
-    .gform-fallback a {
-      color: var(--accent-dark);
-      font-weight: 600;
-      text-decoration: underline;
     }
 
     .relato-form {
@@ -1806,20 +1778,20 @@
       <div class="container">
         <div class="relato-layout">
           <div class="relato-info fade-in">
-            <p class="eyebrow">Triagem por e-mail</p>
+            <p class="eyebrow">Triagem inicial</p>
             <h2 class="section-title">Prefere enviar um breve relato do seu caso?</h2>
             <p class="section-lead">
-              Descreva resumidamente o seu vínculo e o que aparece descontado no contracheque. Você recebe no seu e-mail as orientações iniciais sobre os documentos para a conferência da margem.
+              Descreva resumidamente o seu vínculo e o que aparece descontado no contracheque. O retorno, a confirmação e eventual relatório da análise documental seguem diretamente pelo seu WhatsApp.
             </p>
 
             <ul class="relato-points">
               <li>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Resposta inicial automatizada enviada para o seu e-mail logo após o registro.</span>
+                <span>Registro imediato para triagem técnica pela equipe jurídica.</span>
               </li>
               <li>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Leitura humana posterior pela equipe jurídica com base no seu vínculo.</span>
+                <span>Confirmação e envio do relatório da análise diretamente no seu WhatsApp.</span>
               </li>
               <li>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
@@ -1829,16 +1801,69 @@
           </div>
 
           <div class="relato-card fade-in">
-            <iframe
-              class="gform-embed"
-              src="https://docs.google.com/forms/d/e/1FAIpQLSfRdhqNIdZITXLJ3JmD7yM5wQxAJIx0Bf84vwn-z7qH89Xibg/viewform?embedded=true"
-              title="Formulário de Breve Relato · R&amp;D Advocacia"
-              loading="lazy"
-            >Carregando formulário...</iframe>
-            <div class="gform-fallback">
-              <span>Se preferir, você também pode abrir o formulário em tela cheia.</span>
-              <a href="https://docs.google.com/forms/d/e/1FAIpQLSfRdhqNIdZITXLJ3JmD7yM5wQxAJIx0Bf84vwn-z7qH89Xibg/viewform" target="_blank" rel="noopener noreferrer">Abrir formulário em nova aba</a>
-            </div>
+            <form class="relato-form" id="relato-form" method="POST" action="https://script.google.com/macros/s/AKfycbzoO3n8aRn27RguIJSw6zbFrlk0nyRqiLbGF-1EX-0tqTJDIDe541glSSM3H-CgVmU/exec" target="relato-target-frame" novalidate>
+              <!-- Campo invisivel anti-spam (honeypot) -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="campo-verificacao">Não preencha este campo</label>
+                <input type="text" id="campo-verificacao" name="website" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="relato-nome">Nome completo *</label>
+                  <input type="text" id="relato-nome" name="nome" placeholder="Seu nome" required autocomplete="name">
+                </div>
+
+                <div class="form-field">
+                  <label for="relato-telefone">WhatsApp / Celular (com DDD) *</label>
+                  <input type="tel" id="relato-telefone" name="telefone" placeholder="(00) 00000-0000" required autocomplete="tel" inputmode="tel" maxlength="15">
+                </div>
+              </div>
+
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="relato-vinculo">Qual é o seu vínculo? *</label>
+                  <select id="relato-vinculo" name="vinculo" required>
+                    <option value="">Selecione uma opção</option>
+                    <option value="Executivo Federal">Servidor público federal</option>
+                    <option value="INSS">Aposentado ou pensionista do INSS</option>
+                    <option value="Estado de Goiás">Servidor estadual (Goiás)</option>
+                    <option value="Distrito Federal">Servidor do Distrito Federal</option>
+                    <option value="Municipal ou outro Estado">Servidor municipal ou de outro Estado</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="relato-assunto">Situação principal *</label>
+                  <select id="relato-assunto" name="assunto" required>
+                    <option value="">Selecione uma opção</option>
+                    <option value="Consignado acima da margem">Desconto acima da margem legal</option>
+                    <option value="Cartão consignado (RMC/RCC)">Cartão consignado ou cartão benefício</option>
+                    <option value="Empréstimo não reconhecido">Empréstimo não reconhecido ou fraude</option>
+                    <option value="Revisão de juros">Revisão de juros e cláusulas</option>
+                    <option value="Superendividamento">Superendividamento (Lei 14.181/2021)</option>
+                    <option value="Execução bancária ou outro">Execução bancária ou outra situação</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="relato-texto">Breve relato *</label>
+                <textarea id="relato-texto" name="relato" placeholder="Conte brevemente quais descontos aparecem no contracheque, se há cartão consignado ou empréstimo não reconhecido e há quanto tempo ocorre." required></textarea>
+              </div>
+
+              <div class="form-footer-row">
+                <button type="submit" class="btn btn-navy" id="relato-submit">
+                  Enviar breve relato para análise
+                </button>
+                <p class="form-privacy">
+                  Seus dados são utilizados exclusivamente para retorno pelo WhatsApp sobre a análise solicitada, em conformidade com a LGPD e o sigilo advocatício.
+                </p>
+              </div>
+
+              <div class="form-status" id="relato-status" role="status" aria-live="polite"></div>
+            </form>
+            <iframe name="relato-target-frame" id="relato-target-frame" title="Envio do formulário" style="display:none;" aria-hidden="true"></iframe>
           </div>
         </div>
       </div>
@@ -2167,6 +2192,107 @@
           if (panel) panel.hidden = expanded;
         });
       });
+
+      /* --------------------------------------------------------------------
+         4B. FORMULARIO DE BREVE RELATO (GOOGLE APPS SCRIPT + WHATSAPP)
+         -------------------------------------------------------------------- */
+      var FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzoO3n8aRn27RguIJSw6zbFrlk0nyRqiLbGF-1EX-0tqTJDIDe541glSSM3H-CgVmU/exec';
+
+      var relatoForm = document.getElementById('relato-form');
+      var relatoStatus = document.getElementById('relato-status');
+      var relatoSubmit = document.getElementById('relato-submit');
+      var telefoneInput = document.getElementById('relato-telefone');
+
+      function showFormStatus(type, title, bodyHtml) {
+        if (!relatoStatus) return;
+        relatoStatus.className = 'form-status is-visible ' + (type === 'error' ? 'is-error' : 'is-success');
+        relatoStatus.innerHTML = '<p class="form-status-title">' + title + '</p><div>' + bodyHtml + '</div>';
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      // Mascara simples de celular brasileiro: (00) 00000-0000
+      if (telefoneInput) {
+        telefoneInput.addEventListener('input', function () {
+          var digits = telefoneInput.value.replace(/\D/g, '').slice(0, 11);
+          if (digits.length > 6) {
+            telefoneInput.value = '(' + digits.slice(0, 2) + ') ' + digits.slice(2, 7) + '-' + digits.slice(7);
+          } else if (digits.length > 2) {
+            telefoneInput.value = '(' + digits.slice(0, 2) + ') ' + digits.slice(2);
+          } else if (digits.length > 0) {
+            telefoneInput.value = '(' + digits;
+          }
+        });
+      }
+
+      if (relatoForm) {
+        relatoForm.addEventListener('submit', function (event) {
+          event.preventDefault();
+
+          var honeypot = document.getElementById('campo-verificacao');
+          if (honeypot && honeypot.value.trim() !== '') {
+            return;
+          }
+
+          var nome = (document.getElementById('relato-nome').value || '').trim();
+          var telefone = (document.getElementById('relato-telefone').value || '').trim();
+          var telefoneDigitos = telefone.replace(/\D/g, '');
+          var vinculo = (document.getElementById('relato-vinculo').value || '').trim();
+          var assunto = (document.getElementById('relato-assunto').value || '').trim();
+          var relato = (document.getElementById('relato-texto').value || '').trim();
+
+          if (!nome || !telefone || !vinculo || !assunto || !relato) {
+            showFormStatus('error', 'Preencha todos os campos obrigatórios.', 'Informe nome, celular com DDD, vínculo, situação principal e um breve relato para prosseguir.');
+            return;
+          }
+
+          if (telefoneDigitos.length < 10) {
+            showFormStatus('error', 'Número de celular incompleto.', 'Informe o DDD e o número completo do seu WhatsApp.');
+            return;
+          }
+
+          var waResumo = 'Olá, enviei meu breve relato pelo site. Nome: ' + nome + ' | Vínculo: ' + vinculo + ' | Situação: ' + assunto + '. Relato: ' + relato;
+          var waHref = waBase + encodeURIComponent(waResumo);
+
+          if (relatoSubmit) {
+            relatoSubmit.disabled = true;
+            relatoSubmit.textContent = 'Enviando relato...';
+          }
+
+          var targetFrame = document.getElementById('relato-target-frame');
+          var finalizado = false;
+
+          function concluirEnvio() {
+            if (finalizado) return;
+            finalizado = true;
+            showFormStatus(
+              'success',
+              'Relato registrado com sucesso.',
+              'Recebemos seus dados para triagem (' + escapeHtml(vinculo) + '). A confirmação e o retorno da análise seguirão pelo WhatsApp informado (<strong>' + escapeHtml(telefone) + '</strong>).' +
+              '<div class="form-status-actions"><a class="btn btn-primary btn-sm" href="' + waHref + '" target="_blank" rel="noopener noreferrer">Adiantar envio do contracheque no WhatsApp</a></div>'
+            );
+            relatoForm.reset();
+            if (relatoSubmit) {
+              relatoSubmit.disabled = false;
+              relatoSubmit.textContent = 'Enviar breve relato para análise';
+            }
+          }
+
+          if (targetFrame) {
+            targetFrame.onload = concluirEnvio;
+          }
+          setTimeout(concluirEnvio, 2200);
+
+          relatoForm.setAttribute('action', FORM_ENDPOINT);
+          relatoForm.submit();
+        });
+      }
 
       /* --------------------------------------------------------------------
          5. FADE-IN SUTIL AO ROLAR A PAGINA
