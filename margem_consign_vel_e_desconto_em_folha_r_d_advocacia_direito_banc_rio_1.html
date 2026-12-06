@@ -1,0 +1,2337 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO basico -->
+  <title>Margem Consignável e Desconto em Folha | R&amp;D Advocacia · Direito Bancário</title>
+  <meta name="description" content="Análise técnica de contracheque e margem consignável para servidores públicos federais, estaduais, municipais e beneficiários do INSS. R&amp;D Advocacia · OAB/GO 65292.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0F172A">
+
+  <!-- Open Graph / Compartilhamento -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="O desconto no seu contracheque passou do limite legal? | R&amp;D Advocacia">
+  <meta property="og:description" content="Escritório de advocacia especializado em Direito Bancário. Analisamos os descontos do seu contracheque frente ao limite legal do seu vínculo.">
+  <meta property="og:site_name" content="R&amp;D Advocacia · Margem Consignável">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Margem Consignável | R&amp;D Advocacia · Direito Bancário">
+  <meta name="twitter:description" content="Leitura técnica do contracheque e das consignações em folha para servidores públicos e beneficiários do INSS.">
+
+  <!-- Dados estruturados (Schema.org LegalService) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "R&D Advocacia · Margem Consignável e Direito Bancário",
+    "description": "Atuação jurídica em Direito Bancário com foco em análise de margem consignável, descontos em folha de servidores públicos e beneficiários do INSS, cartão consignado, revisão contratual e superendividamento.",
+    "areaServed": "BR",
+    "serviceType": [
+      "Análise de Margem Consignável",
+      "Revisão de Empréstimo Consignado",
+      "Cartão de Crédito Consignado e Cartão Benefício",
+      "Defesa contra Empréstimos Não Reconhecidos",
+      "Superendividamento (Lei 14.181/2021)"
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts carregadas sem bloquear a renderizacao (preconnect + display=swap) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       1. VARIAVEIS DE IDENTIDADE VISUAL (PALETA PROPRIA: AZUL-MARINHO + GRAFITE + BRONZE)
+       ========================================================================== */
+    :root {
+      --navy-950: #0B1120;
+      --navy-900: #0F172A;
+      --navy-800: #1E293B;
+      --navy-700: #293548;
+      --slate-600: #475569;
+      --slate-500: #64748B;
+      --slate-300: #CBD5E1;
+      --slate-200: #E2E8F0;
+      --surface-bg: #F7F8FA;
+      --surface-alt: #EEF1F6;
+      --white: #FFFFFF;
+
+      /* Acento sobrio em bronze envelhecido (sem verde e sem azul-petroleo) */
+      --accent: #9A6B26;
+      --accent-dark: #7C541B;
+      --accent-light: #C6974F;
+      --accent-tint: #FAF5EC;
+      --accent-border: #E7D6B8;
+
+      --font-serif: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 16px 40px rgba(11, 17, 32, 0.18);
+      --transition: 0.22s ease;
+      --max-width: 1120px;
+    }
+
+    /* ==========================================================================
+       2. RESET E BASE (MOBILE-FIRST)
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--navy-800);
+      background-color: var(--surface-bg);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img, svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    /* Foco acessivel para navegacao por teclado */
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    /* Link para pular ao conteudo principal */
+    .skip-link {
+      position: absolute;
+      top: -48px;
+      left: 16px;
+      background: var(--navy-900);
+      color: var(--white);
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 0.875rem;
+      font-weight: 600;
+      z-index: 200;
+      transition: top var(--transition);
+    }
+
+    .skip-link:focus {
+      top: 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin-inline: auto;
+      padding-inline: 20px;
+    }
+
+    /* ==========================================================================
+       3. TIPOGRAFIA E BOTOES REUTILIZAVEIS
+       ========================================================================== */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-dark);
+      margin-bottom: 12px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 22px;
+      height: 1.5px;
+      background-color: var(--accent);
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 3.2vw, 2.15rem);
+      line-height: 1.28;
+      color: var(--navy-900);
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .section-lead {
+      font-size: 1rem;
+      color: var(--slate-600);
+      max-width: 66ch;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 46px;
+      padding: 12px 22px;
+      border-radius: var(--radius-sm);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      line-height: 1.2;
+      border: 1px solid transparent;
+      transition: background-color var(--transition), border-color var(--transition), color var(--transition), transform var(--transition);
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--white);
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-dark);
+      border-color: var(--accent-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-navy {
+      background-color: var(--navy-900);
+      color: var(--white);
+      border-color: var(--navy-900);
+    }
+
+    .btn-navy:hover {
+      background-color: var(--navy-800);
+      border-color: var(--navy-800);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline-light {
+      background-color: transparent;
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.32);
+    }
+
+    .btn-outline-light:hover {
+      background-color: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.65);
+    }
+
+    .btn-sm {
+      min-height: 40px;
+      padding: 9px 16px;
+      font-size: 0.875rem;
+    }
+
+    /* ==========================================================================
+       4. HEADER E NAVEGACAO RESPONSIVA
+       ========================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(11, 17, 32, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 70px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .brand-main {
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--white);
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--accent-light);
+      white-space: nowrap;
+    }
+
+    .nav-desktop {
+      display: none;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-desktop a {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.84);
+      transition: color var(--transition);
+      white-space: nowrap;
+    }
+
+    .nav-desktop a:hover {
+      color: var(--white);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .header-cta-desktop {
+      display: none;
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius-sm);
+      color: var(--white);
+    }
+
+    .nav-mobile {
+      display: none;
+      background-color: var(--navy-950);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 16px 20px 22px;
+    }
+
+    .nav-mobile.is-open {
+      display: block;
+    }
+
+    .nav-mobile-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    .nav-mobile-list a {
+      display: block;
+      padding: 10px 4px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.9);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .nav-mobile .btn {
+      width: 100%;
+    }
+
+    /* ==========================================================================
+       5. HERO (GANCHO TECNICO + CONSULTA DE TETOS POR VINCULO)
+       ========================================================================== */
+    .hero {
+      background: linear-gradient(155deg, var(--navy-950) 0%, var(--navy-900) 58%, #1A2438 100%);
+      color: var(--white);
+      padding: 52px 0 60px;
+      position: relative;
+      border-bottom: 3px solid var(--accent);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      background: rgba(198, 151, 79, 0.14);
+      border: 1px solid rgba(198, 151, 79, 0.36);
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: #E8C78E;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 4.4vw, 2.65rem);
+      line-height: 1.22;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 18px;
+    }
+
+    .hero-clarification {
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: #F1E3C8;
+      padding-left: 14px;
+      border-left: 3px solid var(--accent-light);
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+
+    .hero-description {
+      font-size: 0.98rem;
+      color: rgba(255, 255, 255, 0.84);
+      max-width: 58ch;
+      margin-bottom: 26px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 22px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.75);
+    }
+
+    .hero-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    /* Painel interativo de tetos legais no Hero */
+    .limits-card {
+      background-color: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .limits-card-header {
+      margin-bottom: 16px;
+    }
+
+    .limits-card-kicker {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--accent-light);
+      margin-bottom: 4px;
+    }
+
+    .limits-card-title {
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
+      color: var(--white);
+      font-weight: 700;
+    }
+
+    .vinculo-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+
+    .vinculo-tab {
+      background: rgba(255, 255, 255, 0.07);
+      color: rgba(255, 255, 255, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius-sm);
+      padding: 7px 12px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      transition: background-color var(--transition), color var(--transition), border-color var(--transition);
+    }
+
+    .vinculo-tab:hover {
+      background: rgba(255, 255, 255, 0.14);
+      color: var(--white);
+    }
+
+    .vinculo-tab[aria-selected="true"] {
+      background: var(--accent);
+      border-color: var(--accent-light);
+      color: var(--white);
+    }
+
+    .vinculo-panel {
+      background: rgba(11, 17, 32, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+
+    .vinculo-headline {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .vinculo-name {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--white);
+    }
+
+    .vinculo-percent {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: #E8C78E;
+    }
+
+    .vinculo-breakdown {
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.86);
+      margin-bottom: 12px;
+      line-height: 1.55;
+    }
+
+    .vinculo-law {
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.68);
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .limits-footnote {
+      margin-top: 14px;
+      font-size: 0.76rem;
+      color: rgba(255, 255, 255, 0.66);
+      line-height: 1.5;
+    }
+
+    /* ==========================================================================
+       6. SECOES PADRAO
+       ========================================================================== */
+    .section {
+      padding: 58px 0;
+    }
+
+    .section-alt {
+      background-color: var(--white);
+      border-top: 1px solid var(--slate-200);
+      border-bottom: 1px solid var(--slate-200);
+    }
+
+    .section-header {
+      margin-bottom: 34px;
+    }
+
+    /* ==========================================================================
+       7. COMO FUNCIONA A ANALISE (3 PASSOS + PUBLICO)
+       ========================================================================== */
+    .audience-strip {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      background-color: var(--accent-tint);
+      border: 1px solid var(--accent-border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      margin-bottom: 34px;
+    }
+
+    .audience-strip-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .audience-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .audience-tag {
+      background: var(--white);
+      border: 1px solid var(--accent-border);
+      color: var(--navy-800);
+      font-size: 0.84rem;
+      font-weight: 500;
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .step-card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .step-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: var(--navy-900);
+      color: #E8C78E;
+      font-family: var(--font-serif);
+      font-size: 0.95rem;
+      font-weight: 700;
+    }
+
+    .step-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      color: var(--navy-900);
+      line-height: 1.35;
+    }
+
+    .step-card p {
+      font-size: 0.93rem;
+      color: var(--slate-600);
+    }
+
+    /* ==========================================================================
+       8. EM QUAIS SITUACOES ATUAMOS (CARDS DE SERVICO COM AVISO OAB)
+       ========================================================================== */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .service-card {
+      background: var(--surface-bg);
+      border: 1px solid var(--slate-200);
+      border-top: 3px solid var(--navy-900);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: border-top-color var(--transition), box-shadow var(--transition), transform var(--transition);
+    }
+
+    .service-card:hover {
+      border-top-color: var(--accent);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-2px);
+    }
+
+    .service-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      background-color: var(--white);
+      border: 1px solid var(--slate-200);
+      color: var(--navy-900);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+
+    .service-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      color: var(--navy-900);
+      line-height: 1.35;
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      font-size: 0.92rem;
+      color: var(--slate-600);
+      margin-bottom: 14px;
+    }
+
+    .service-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--accent-dark);
+      transition: color var(--transition), gap var(--transition);
+    }
+
+    .service-link:hover {
+      color: var(--navy-900);
+      gap: 9px;
+    }
+
+
+
+    /* ==========================================================================
+       9. DOCUMENTOS PARA A ANALISE (CHECKLIST INTERATIVO)
+       ========================================================================== */
+    .docs-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .docs-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .doc-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      cursor: pointer;
+      transition: border-color var(--transition), background-color var(--transition);
+    }
+
+    .doc-item:hover {
+      border-color: var(--accent-light);
+    }
+
+    .doc-item.is-checked {
+      border-color: var(--accent);
+      background-color: var(--accent-tint);
+    }
+
+    .doc-checkbox {
+      width: 20px;
+      height: 20px;
+      margin-top: 2px;
+      accent-color: var(--accent);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .doc-content h3 {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--navy-900);
+      margin-bottom: 4px;
+    }
+
+    .doc-content p {
+      font-size: 0.88rem;
+      color: var(--slate-600);
+    }
+
+    .docs-summary {
+      background: var(--navy-900);
+      color: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .docs-summary h3 {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+      color: var(--white);
+    }
+
+    .docs-summary p {
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.82);
+      margin-bottom: 18px;
+    }
+
+    .docs-progress {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      color: #E8C78E;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .docs-progress-bar {
+      width: 100%;
+      height: 6px;
+      background: rgba(255, 255, 255, 0.14);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 20px;
+    }
+
+    .docs-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--accent-light);
+      transition: width 0.25s ease;
+    }
+
+    .docs-summary .btn {
+      width: 100%;
+    }
+
+    .docs-note {
+      margin-top: 14px;
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.68);
+      line-height: 1.5;
+    }
+
+    /* ==========================================================================
+       9B. FORMULARIO DE BREVE RELATO (RESPOSTA AUTOMATIZADA POR E-MAIL)
+       ========================================================================== */
+    .relato-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .relato-info {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .relato-points {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    .relato-points li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.92rem;
+      color: var(--slate-600);
+    }
+
+    .relato-points svg {
+      flex-shrink: 0;
+      margin-top: 3px;
+      color: var(--accent-dark);
+    }
+
+    .relato-card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-top: 3px solid var(--accent);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .relato-form {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-field label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--navy-900);
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+      width: 100%;
+      font-family: inherit;
+      font-size: 0.94rem;
+      color: var(--navy-900);
+      background-color: var(--surface-bg);
+      border: 1px solid var(--slate-300);
+      border-radius: var(--radius-sm);
+      padding: 11px 13px;
+      transition: border-color var(--transition), background-color var(--transition);
+    }
+
+    .form-field input:focus,
+    .form-field select:focus,
+    .form-field textarea:focus {
+      background-color: var(--white);
+      border-color: var(--accent);
+      outline: 2px solid rgba(154, 107, 38, 0.22);
+      outline-offset: 0;
+    }
+
+    .form-field textarea {
+      min-height: 118px;
+      resize: vertical;
+      line-height: 1.55;
+    }
+
+    .hp-field {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .form-footer-row {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .form-privacy {
+      font-size: 0.78rem;
+      color: var(--slate-500);
+      line-height: 1.45;
+    }
+
+    .form-status {
+      display: none;
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      font-size: 0.9rem;
+      line-height: 1.55;
+    }
+
+    .form-status.is-visible {
+      display: block;
+    }
+
+    .form-status.is-success {
+      background-color: var(--accent-tint);
+      border: 1px solid var(--accent-border);
+      color: var(--navy-900);
+    }
+
+    .form-status.is-error {
+      background-color: #FEF2F2;
+      border: 1px solid #FECACA;
+      color: #991B1B;
+    }
+
+    .form-status-title {
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--navy-900);
+    }
+
+    .form-status-actions {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* ==========================================================================
+       10. PERGUNTAS FREQUENTES (ACCORDION ACESSIVEL)
+       ========================================================================== */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 820px;
+    }
+
+    .faq-item {
+      background: var(--surface-bg);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--navy-900);
+      line-height: 1.4;
+    }
+
+    .faq-question:hover {
+      background-color: var(--surface-alt);
+    }
+
+    .faq-icon {
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      color: var(--accent-dark);
+      transition: transform var(--transition);
+    }
+
+    .faq-question[aria-expanded="true"] .faq-icon {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      padding: 0 20px 18px;
+      font-size: 0.93rem;
+      color: var(--slate-600);
+      line-height: 1.65;
+    }
+
+    .faq-answer[hidden] {
+      display: none;
+    }
+
+    /* ==========================================================================
+       11. FAIXA DE CTA FINAL
+       ========================================================================== */
+    .cta-band {
+      background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-800) 100%);
+      color: var(--white);
+      padding: 56px 0;
+    }
+
+    .cta-band-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      align-items: flex-start;
+      justify-content: space-between;
+    }
+
+    .cta-band h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.45rem, 3vw, 2rem);
+      line-height: 1.28;
+      margin-bottom: 10px;
+      max-width: 26ch;
+    }
+
+    .cta-band p {
+      font-size: 0.96rem;
+      color: rgba(255, 255, 255, 0.82);
+      max-width: 58ch;
+    }
+
+    /* ==========================================================================
+       12. FOOTER INSTITUCIONAL (CONFORMIDADE OAB PROV. 205/2021)
+       ========================================================================== */
+    .site-footer {
+      background-color: var(--navy-950);
+      color: rgba(255, 255, 255, 0.78);
+      padding: 44px 0 92px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      margin-bottom: 28px;
+    }
+
+    .footer-brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+
+    .footer-brand-sub {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-light);
+      margin-bottom: 12px;
+    }
+
+    .footer-text {
+      font-size: 0.87rem;
+      color: rgba(255, 255, 255, 0.74);
+      max-width: 52ch;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+
+    .footer-links a {
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.78);
+      transition: color var(--transition);
+    }
+
+    .footer-links a:hover {
+      color: #E8C78E;
+    }
+
+    .footer-legal {
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.79rem;
+      color: rgba(255, 255, 255, 0.66);
+      line-height: 1.55;
+    }
+
+    .footer-legal strong {
+      color: var(--white);
+      font-weight: 600;
+    }
+
+    /* ==========================================================================
+       13. BOTAO FLUTUANTE DE WHATSAPP
+       ========================================================================== */
+    .whatsapp-float {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 95;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background-color: var(--navy-900);
+      color: var(--white);
+      border: 1.5px solid var(--accent-light);
+      border-radius: 999px;
+      padding: 12px 18px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      box-shadow: 0 10px 28px rgba(11, 17, 32, 0.34);
+      transition: background-color var(--transition), transform var(--transition), box-shadow var(--transition);
+    }
+
+    .whatsapp-float:hover {
+      background-color: var(--accent-dark);
+      border-color: var(--accent-light);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(11, 17, 32, 0.42);
+    }
+
+    .whatsapp-float-label {
+      display: none;
+    }
+
+    /* ==========================================================================
+       14. FADE-IN SUTIL (RESPEITA PREFERS-REDUCED-MOTION)
+       ========================================================================== */
+    .js-ready .fade-in {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+
+    .js-ready .fade-in.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .js-ready .fade-in,
+      .js-ready .fade-in.is-visible {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .btn, .service-card, .whatsapp-float, .faq-icon {
+        transition: none;
+      }
+    }
+
+    /* ==========================================================================
+       15. BREAKPOINTS RESPONSIVOS (TABLET E DESKTOP)
+       ========================================================================== */
+    @media (min-width: 640px) {
+      .hero-cta-group {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+
+      .whatsapp-float-label {
+        display: inline;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .section {
+        padding: 76px 0;
+      }
+
+      .steps-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .docs-layout {
+        grid-template-columns: 1.35fr 0.95fr;
+      }
+
+      .relato-layout {
+        grid-template-columns: 0.9fr 1.25fr;
+        gap: 36px;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1.5fr 1fr 1fr;
+      }
+
+      .site-footer {
+        padding-bottom: 52px;
+      }
+    }
+
+    @media (min-width: 960px) {
+      .nav-desktop {
+        display: flex;
+      }
+
+      .header-cta-desktop {
+        display: inline-flex;
+      }
+
+      .menu-toggle,
+      .nav-mobile {
+        display: none !important;
+      }
+
+      .hero {
+        padding: 74px 0 80px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.18fr 0.92fr;
+        gap: 44px;
+        align-items: center;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .cta-band-inner {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+  <!-- ======================================================================
+       HEADER: MARCA, NAVEGACAO E CTA WHATSAPP
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand" aria-label="R&amp;D Advocacia, Margem Consignável e Direito Bancário">
+        <span class="brand-main">R&amp;D Advocacia</span>
+        <span class="brand-sub">Margem Consignável · Direito Bancário</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#atuacao">Situações</a>
+        <a href="#documentos">Documentos</a>
+        <a href="#breve-relato">Breve relato</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          class="btn btn-primary btn-sm header-cta-desktop"
+          href="https://wa.me/5564992973416?text=Ol%C3%A1%2C%20gostaria%20de%20enviar%20meu%20contracheque%20para%20an%C3%A1lise%20da%20margem%20consign%C3%A1vel."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          Falar no WhatsApp
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="nav-mobile"
+          aria-label="Abrir menu de navegação"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu mobile colapsavel -->
+    <nav class="nav-mobile" id="nav-mobile" aria-label="Navegação móvel">
+      <ul class="nav-mobile-list">
+        <li><a href="#como-funciona">Como funciona a análise</a></li>
+        <li><a href="#atuacao">Em quais situações atuamos</a></li>
+        <li><a href="#documentos">Documentos para a análise</a></li>
+        <li><a href="#breve-relato">Enviar breve relato</a></li>
+        <li><a href="#duvidas">Perguntas frequentes</a></li>
+      </ul>
+      <a
+        class="btn btn-primary"
+        href="https://wa.me/5564992973416?text=Ol%C3%A1%2C%20gostaria%20de%20enviar%20meu%20contracheque%20para%20an%C3%A1lise%20da%20margem%20consign%C3%A1vel."
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Enviar contracheque pelo WhatsApp
+      </a>
+    </nav>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- ====================================================================
+         HERO: GANCHO PRINCIPAL + ESCLARECIMENTO + CONSULTA DE TETOS
+         ==================================================================== -->
+    <section class="hero" id="topo">
+      <div class="container hero-grid">
+        <div class="fade-in">
+          <div class="hero-badge">
+            <span>Direito Bancário · Servidores Públicos e INSS</span>
+          </div>
+
+          <h1>O desconto no seu contracheque passou do limite legal?</h1>
+
+          <p class="hero-clarification">
+            Somos um escritório de advocacia, não somos banco e não vendemos empréstimo.
+          </p>
+
+          <p class="hero-description">
+            Analisamos o que é descontado no seu contracheque ou extrato de benefício, comparamos com o limite legal do seu vínculo e explicamos, com base na documentação, o que é juridicamente possível fazer.
+          </p>
+
+          <div class="hero-cta-group">
+            <a
+              class="btn btn-primary"
+              href="https://wa.me/5564992973416?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20uma%20an%C3%A1lise%20do%20meu%20contracheque%20e%20dos%20descontos%20consignados."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              Enviar contracheque para análise
+            </a>
+
+            <a class="btn btn-outline-light" href="#como-funciona">
+              Entender como funciona
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#E8C78E" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Atendimento online em todo o Brasil
+            </span>
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#E8C78E" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Leitura técnica baseada em documentos
+            </span>
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#E8C78E" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              OAB/GO 65292
+            </span>
+          </div>
+        </div>
+
+        <!-- Painel interativo: referencia rapida dos tetos vigentes por vinculo -->
+        <aside class="limits-card fade-in" aria-label="Referência de limites legais por vínculo">
+          <div class="limits-card-header">
+            <p class="limits-card-kicker">Referência normativa por vínculo</p>
+            <h2 class="limits-card-title">O teto legal varia conforme o ente pagador</h2>
+          </div>
+
+          <div class="vinculo-tabs" role="tablist" aria-label="Selecione o vínculo funcional ou previdenciário">
+            <button type="button" class="vinculo-tab" role="tab" aria-selected="true" data-vinculo="federal">Executivo Federal</button>
+            <button type="button" class="vinculo-tab" role="tab" aria-selected="false" data-vinculo="inss">INSS</button>
+            <button type="button" class="vinculo-tab" role="tab" aria-selected="false" data-vinculo="goias">Goiás</button>
+            <button type="button" class="vinculo-tab" role="tab" aria-selected="false" data-vinculo="df">Distrito Federal</button>
+            <button type="button" class="vinculo-tab" role="tab" aria-selected="false" data-vinculo="municipal">Municípios / Outros</button>
+          </div>
+
+          <div class="vinculo-panel" role="tabpanel" id="vinculo-panel" aria-live="polite">
+            <div class="vinculo-headline">
+              <span class="vinculo-name" id="vinculo-name">Servidores do Executivo Federal</span>
+              <span class="vinculo-percent" id="vinculo-percent">Até 45%</span>
+            </div>
+            <p class="vinculo-breakdown" id="vinculo-breakdown">
+              35% para empréstimos consignados, somados a 5% exclusivos para cartão de crédito consignado e 5% exclusivos para cartão consignado de benefício. Há também teto global de 70% somando descontos obrigatórios e facultativos.
+            </p>
+            <p class="vinculo-law" id="vinculo-law">
+              Referência: Lei nº 14.509/2022 (art. 2º, parágrafo único, e art. 5º).
+            </p>
+          </div>
+
+          <p class="limits-footnote">
+            A base de cálculo (remuneração bruta, líquida ou verbas transitórias) e a data de contratação de cada empréstimo influenciam a apuração exata do excesso.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         COMO FUNCIONA A ANALISE (3 PASSOS)
+         ==================================================================== -->
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="eyebrow">Método de trabalho</p>
+          <h2 class="section-title">Como funciona a análise</h2>
+          <p class="section-lead">
+            Nosso trabalho começa pela conferência objetiva dos números do seu contracheque, sem promessas genéricas e sem intermediação financeira.
+          </p>
+        </div>
+
+        <div class="audience-strip fade-in">
+          <span class="audience-strip-title">Público atendido</span>
+          <div class="audience-tags">
+            <span class="audience-tag">Servidores públicos federais</span>
+            <span class="audience-tag">Servidores estaduais</span>
+            <span class="audience-tag">Servidores municipais</span>
+            <span class="audience-tag">Aposentados e pensionistas do INSS</span>
+          </div>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card fade-in">
+            <span class="step-number" aria-hidden="true">1</span>
+            <h3>A análise parte do contracheque</h3>
+            <p>
+              Você envia o contracheque recente e o detalhamento das consignações (ou o extrato de empréstimos consignados do Meu INSS). Identificamos cada rubrica, banco credor, prazo e modalidade descontada em folha.
+            </p>
+          </article>
+
+          <article class="step-card fade-in">
+            <span class="step-number" aria-hidden="true">2</span>
+            <h3>Comparamos com o limite do seu vínculo</h3>
+            <p>
+              Conferimos os descontos frente à norma aplicável ao seu ente: 35% no Estado de Goiás, 40% no Distrito Federal, 45% no Executivo Federal e 45% no INSS (somando empréstimos e cartões), além do estatuto próprio de cada município ou estado.
+            </p>
+          </article>
+
+          <article class="step-card fade-in">
+            <span class="step-number" aria-hidden="true">3</span>
+            <h3>Você recebe a leitura antes de decidir</h3>
+            <p>
+              Apresentamos o diagnóstico documental de forma clara: se há excesso de margem, irregularidade contratual ou necessidade de documentos complementares. A decisão de agir é inteiramente sua.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         EM QUAIS SITUACOES ATUAMOS (6 CARDS + AVISO TECNICO OAB EM CADA BLOCO)
+         ==================================================================== -->
+    <section class="section section-alt" id="atuacao">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="eyebrow">Áreas de atuação</p>
+          <h2 class="section-title">Em quais situações atuamos</h2>
+          <p class="section-lead">
+            Atuação técnica em Direito Bancário voltada à revisão de descontos em folha, contratos consignados e proteção da renda alimentar do servidor e do beneficiário.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Card 1 -->
+          <article class="service-card fade-in">
+            <div>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="12" y1="1" x2="12" y2="23"/>
+                  <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                </svg>
+              </div>
+              <h3>Empréstimo consignado acima da margem</h3>
+              <p>
+                Análise de contratos cuja soma de parcelas ultrapassa o percentual permitido pela legislação do seu vínculo, buscando a readequação do limite de descontos em folha de pagamento.
+              </p>
+              <a
+                class="service-link"
+                href="https://wa.me/5564992973416?text=Ol%C3%A1%2C%20preciso%20analisar%20descontos%20de%20empr%C3%A9stimo%20consignado%20acima%20da%20margem."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Avaliar esta situação
+                <span aria-hidden="true">&#8594;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="service-card fade-in">
+            <div>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="1" y="4" width="22" height="16" rx="2" ry="2"/>
+                  <line x1="1" y1="10" x2="23" y2="10"/>
+                </svg>
+              </div>
+              <h3>Cartão de crédito consignado e cartão benefício</h3>
+              <p>
+                Exame de descontos de RMC e RCC, que possuem regra própria de margem e amortização. Verificamos reservas de margem não autorizadas e cobranças contínuas que não reduzem o saldo devedor.
+              </p>
+              <a
+                class="service-link"
+                href="https://wa.me/5564992973416?text=Ol%C3%A1%2C%20gostaria%20de%20verificar%20descontos%20de%20cart%C3%A3o%20consignado%20ou%20cart%C3%A3o%20benef%C3%ADcio%20no%20meu%20contracheque."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Avaliar esta situação
+                <span aria-hidden="true">&#8594;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="service-card fade-in">
+            <div>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <line x1="12" y1="8" x2="12" y2="12"/>
+                  <line x1="12" y1="16" x2="12.01" y2="16"/>
+                </svg>
+              </div>
+              <h3>Empréstimos não reconhecidos, fraude ou contratação indevida</h3>
+              <p>
+                Medidas administrativas e judiciais para apurar contratos sem autorização válida, buscando a suspensão dos descontos em folha e a devolução dos valores pagos indevidamente, inclusive em dobro quando cabível.
+              </p>
+              <a
+                class="service-link"
+                href="https://wa.me/5564992973416?text=Ol%C3%A1%2C%20identifiquei%20um%20desconto%20de%20empr%C3%A9stimo%20que%20n%C3%A3o%20reconhe%C3%A7o%20na%20minha%20folha."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Avaliar esta situação
+                <span aria-hidden="true">&#8594;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="service-card fade-in">
+            <div>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="16" y1="13" x2="8" y2="13"/>
+                  <line x1="16" y1="17" x2="8" y2="17"/>
+                </svg>
+              </div>
+              <h3>Revisão de juros e cláusulas abusivas</h3>
+              <p>
+                Conferência técnica do contrato bancário frente à taxa média de mercado divulgada pelo Banco Central, encargos acessórios, venda casada de seguros e refinanciamentos sucessivos.
+              </p>
+              <a
+                class="service-link"
+                href="https://wa.me/5564992973416?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20an%C3%A1lise%20para%20revis%C3%A3o%20de%20juros%20e%20cl%C3%A1usulas%20do%20meu%20contrato%20consignado."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Avaliar esta situação
+                <span aria-hidden="true">&#8594;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="service-card fade-in">
+            <div>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3v18"/>
+                  <path d="M5 7h14"/>
+                  <path d="M3 14l2-7 2 7a2.83 2.83 0 0 1-4 0z"/>
+                  <path d="M17 14l2-7 2 7a2.83 2.83 0 0 1-4 0z"/>
+                </svg>
+              </div>
+              <h3>Superendividamento: repactuação de dívidas</h3>
+              <p>
+                Estruturação de plano de repactuação global com credores nos termos da Lei nº 14.181/2021, voltado a preservar o mínimo existencial quando o conjunto de dívidas compromete a subsistência familiar.
+              </p>
+              <a
+                class="service-link"
+                href="https://wa.me/5564992973416?text=Ol%C3%A1%2C%20gostaria%20de%20entender%20se%20meu%20caso%20se%20enquadra%20na%20Lei%20do%20Superendividamento."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Avaliar esta situação
+                <span aria-hidden="true">&#8594;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="service-card fade-in">
+            <div>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </div>
+              <h3>Execução bancária: defesa e prazos</h3>
+              <p>
+                Acompanhamento técnico em ações de cobrança, monitórias ou execuções propostas por instituições financeiras, com verificação de prazos processuais, cálculos apresentados e impenhorabilidade de verbas salariais.
+              </p>
+              <a
+                class="service-link"
+                href="https://wa.me/5564992973416?text=Ol%C3%A1%2C%20recebi%20uma%20cita%C3%A7%C3%A3o%20ou%20cobran%C3%A7a%20judicial%20banc%C3%A1ria%20e%20preciso%20de%20orienta%C3%A7%C3%A3o%20sobre%20prazos%20e%20defesa."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Avaliar esta situação
+                <span aria-hidden="true">&#8594;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         DOCUMENTOS PARA A ANALISE (CHECKLIST INTERATIVO)
+         ==================================================================== -->
+    <section class="section" id="documentos">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="eyebrow">Preparação documental</p>
+          <h2 class="section-title">Documentos para a análise</h2>
+          <p class="section-lead">
+            Marque abaixo o que você já tem disponível. Mesmo que ainda não possua os contratos bancários, a leitura inicial pode começar pelo contracheque ou extrato de consignações.
+          </p>
+        </div>
+
+        <div class="docs-layout">
+          <div class="docs-list fade-in" id="docs-checklist">
+            <label class="doc-item" for="doc-contracheque">
+              <input class="doc-checkbox" type="checkbox" id="doc-contracheque" value="Contracheque / detalhamento das consignações">
+              <span class="doc-content">
+                <h3>Contracheque recente e detalhamento das consignações</h3>
+                <p>Últimos contracheques do portal do servidor (como SouGov, Portal do Servidor estadual ou municipal) ou extrato de empréstimos consignados e HISCRE do Meu INSS.</p>
+              </span>
+            </label>
+
+            <label class="doc-item" for="doc-contratos">
+              <input class="doc-checkbox" type="checkbox" id="doc-contratos" value="Contratos dos empréstimos ou cartões">
+              <span class="doc-content">
+                <h3>Contratos dos empréstimos ou cartões (se possuir)</h3>
+                <p>Cópia dos contratos, faturas do cartão consignado ou demonstrativos de refinanciamento. Caso o banco não tenha fornecido, orientamos sobre como obtê-los.</p>
+              </span>
+            </label>
+
+            <label class="doc-item" for="doc-pessoais">
+              <input class="doc-checkbox" type="checkbox" id="doc-pessoais" value="Documentos pessoais (RG/CNH e comprovante de endereço)">
+              <span class="doc-content">
+                <h3>Documentos pessoais</h3>
+                <p>Documento de identificação com foto (RG ou CNH) e comprovante de endereço atualizado, necessários caso você decida formalizar a contratação após a leitura técnica.</p>
+              </span>
+            </label>
+          </div>
+
+          <aside class="docs-summary fade-in">
+            <h3>Pronto para enviar os arquivos?</h3>
+            <p>
+              O envio inicial pelo WhatsApp serve para triagem documental. Tratamos seus documentos com sigilo profissional inerente à advocacia.
+            </p>
+
+            <div class="docs-progress">
+              <span id="docs-count-label">0 de 3 itens marcados</span>
+              <span id="docs-percent-label">0%</span>
+            </div>
+            <div class="docs-progress-bar" aria-hidden="true">
+              <div class="docs-progress-fill" id="docs-progress-fill"></div>
+            </div>
+
+            <a
+              class="btn btn-primary"
+              id="docs-whatsapp-cta"
+              href="https://wa.me/5564992973416?text=Ol%C3%A1%2C%20gostaria%20de%20enviar%20minha%20documenta%C3%A7%C3%A3o%20para%20an%C3%A1lise%20de%20margem%20consign%C3%A1vel."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Enviar documentos pelo WhatsApp
+            </a>
+
+            <p class="docs-note">
+              Não consegue baixar o detalhamento agora? Chame mesmo assim e indicamos onde localizar o arquivo no portal do seu órgão ou no Meu INSS.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         BREVE RELATO (FORMULARIO COM RESPOSTA AUTOMATIZADA POR E-MAIL)
+         ==================================================================== -->
+    <section class="section section-alt" id="breve-relato">
+      <div class="container">
+        <div class="relato-layout">
+          <div class="relato-info fade-in">
+            <p class="eyebrow">Triagem por e-mail</p>
+            <h2 class="section-title">Prefere enviar um breve relato do seu caso?</h2>
+            <p class="section-lead">
+              Descreva resumidamente o seu vínculo e o que aparece descontado no contracheque. Você recebe no seu e-mail as orientações iniciais sobre os documentos para a conferência da margem.
+            </p>
+
+            <ul class="relato-points">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Resposta inicial automatizada enviada para o seu e-mail logo após o registro.</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Leitura humana posterior pela equipe jurídica com base no seu vínculo.</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Sigilo profissional e sem compromisso de contratação.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="relato-card fade-in">
+            <form class="relato-form" id="relato-form" novalidate>
+              <!-- Campo invisivel anti-spam (honeypot) -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="campo-verificacao">Não preencha este campo</label>
+                <input type="text" id="campo-verificacao" name="website" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="relato-nome">Nome completo *</label>
+                  <input type="text" id="relato-nome" name="nome" placeholder="Seu nome" required autocomplete="name">
+                </div>
+
+                <div class="form-field">
+                  <label for="relato-email">Seu melhor e-mail *</label>
+                  <input type="email" id="relato-email" name="email" placeholder="nome@exemplo.com" required autocomplete="email">
+                </div>
+              </div>
+
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="relato-vinculo">Qual é o seu vínculo? *</label>
+                  <select id="relato-vinculo" name="vinculo" required>
+                    <option value="">Selecione uma opção</option>
+                    <option value="Executivo Federal">Servidor público federal</option>
+                    <option value="INSS">Aposentado ou pensionista do INSS</option>
+                    <option value="Estado de Goiás">Servidor estadual (Goiás)</option>
+                    <option value="Distrito Federal">Servidor do Distrito Federal</option>
+                    <option value="Municipal ou outro Estado">Servidor municipal ou de outro Estado</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="relato-assunto">Situação principal *</label>
+                  <select id="relato-assunto" name="assunto" required>
+                    <option value="">Selecione uma opção</option>
+                    <option value="Consignado acima da margem">Desconto acima da margem legal</option>
+                    <option value="Cartão consignado (RMC/RCC)">Cartão consignado ou cartão benefício</option>
+                    <option value="Empréstimo não reconhecido">Empréstimo não reconhecido ou fraude</option>
+                    <option value="Revisão de juros">Revisão de juros e cláusulas</option>
+                    <option value="Superendividamento">Superendividamento (Lei 14.181/2021)</option>
+                    <option value="Execução bancária ou outro">Execução bancária ou outra situação</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="relato-texto">Breve relato *</label>
+                <textarea id="relato-texto" name="relato" placeholder="Conte brevemente quais descontos aparecem no contracheque, se há cartão consignado ou empréstimo não reconhecido e há quanto tempo ocorre." required></textarea>
+              </div>
+
+              <div class="form-footer-row">
+                <button type="submit" class="btn btn-navy" id="relato-submit">
+                  Enviar breve relato e receber orientações por e-mail
+                </button>
+                <p class="form-privacy">
+                  Seus dados são utilizados exclusivamente para retorno sobre a análise solicitada, em conformidade com a LGPD e o sigilo advocatício.
+                </p>
+              </div>
+
+              <div class="form-status" id="relato-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         PERGUNTAS FREQUENTES (FAQ)
+         ==================================================================== -->
+    <section class="section" id="duvidas">
+      <div class="container">
+        <div class="section-header fade-in">
+          <p class="eyebrow">Esclarecimentos</p>
+          <h2 class="section-title">Perguntas frequentes</h2>
+          <p class="section-lead">
+            Respostas diretas sobre como funciona a verificação da margem consignável e o atendimento jurídico.
+          </p>
+        </div>
+
+        <div class="faq-list fade-in">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-1">
+              <span>Vocês fazem portabilidade, refinanciamento ou oferecem empréstimo novo?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-1" hidden>
+              Não. Somos um escritório de advocacia, não somos banco, financeira nem correspondente bancário. Não vendemos nem intermediamos crédito. Nossa atuação é estritamente jurídica, voltada à análise documental dos descontos em folha e dos contratos já existentes.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-2">
+              <span>Qual é o limite legal da margem consignável?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-2" hidden>
+              O teto varia de acordo com o ente pagador e o regime jurídico. Como referência: 35% para servidores do Estado de Goiás (Lei Estadual nº 16.898/2010 c/c Lei nº 21.665/2022), 40% no Distrito Federal (LC nº 840/2011 c/c LC nº 1.015/2022), 45% no Executivo Federal (Lei nº 14.509/2022) e 45% para aposentados e pensionistas do INSS (Lei nº 10.820/2003 c/c Lei nº 14.431/2022), somando empréstimo e cartões consignados. Municípios e outros estados possuem regras próprias que são verificadas caso a caso.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-3">
+              <span>Qual a diferença entre empréstimo consignado e cartão consignado (RMC ou RCC)?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-3" hidden>
+              No empréstimo consignado tradicional há número fixo de parcelas com data para terminar. Já no cartão de crédito consignado (RMC) e no cartão consignado de benefício (RCC), a folha desconta um valor mínimo mensal referente à reserva de margem, o que pode fazer o saldo devedor se prolongar por anos se não houver quitação integral da fatura. Na análise, verificamos se houve contratação consciente e regular dessa modalidade.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-4">
+              <span>Não tenho a cópia dos contratos em mãos. Ainda assim é possível analisar?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-4" hidden>
+              Sim. A primeira leitura parte do contracheque e do detalhamento das consignações (ou do extrato do Meu INSS), que já permitem identificar os bancos, os valores descontados e o percentual comprometido. Se for necessário o instrumento contratual completo, orientamos sobre o requerimento administrativo ou judicial da via junto à instituição financeira.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-5">
+              <span>O atendimento funciona para servidores de outros estados e municípios?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-5" hidden>
+              Sim. O envio de documentos, a análise preliminar e o acompanhamento processual ocorrem de forma 100% digital, atendendo servidores federais, estaduais, municipais e beneficiários do INSS em todo o território nacional, respeitando a legislação específica de cada ente.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-6">
+              <span>Há garantia de redução dos descontos ou de liminar?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-6" hidden>
+              Não existe garantia ou promessa de resultado na advocacia. A viabilidade de eventual pedido administrativo ou judicial depende da documentação apresentada, das provas disponíveis, da legislação aplicável ao vínculo e do entendimento do juízo competente. Por isso, entregamos uma leitura técnica transparente antes de qualquer decisão.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         FAIXA DE CTA FINAL
+         ==================================================================== -->
+    <section class="cta-band">
+      <div class="container cta-band-inner fade-in">
+        <div>
+          <h2>Quer conferir se os descontos em folha respeitam o limite do seu vínculo?</h2>
+          <p>
+            Envie seu contracheque ou extrato de consignações pelo WhatsApp. Você recebe uma explicação objetiva baseada nos documentos antes de decidir qualquer medida.
+          </p>
+        </div>
+
+        <a
+          class="btn btn-primary"
+          href="https://wa.me/5564992973416?text=Ol%C3%A1%2C%20quero%20enviar%20meu%20contracheque%20para%20verificar%20a%20margem%20consign%C3%A1vel."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          Iniciar atendimento no WhatsApp
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER INSTITUCIONAL (OAB PROVIMENTO 205/2021)
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand-name">R&amp;D Advocacia</p>
+          <p class="footer-brand-sub">Margem Consignável · Direito Bancário</p>
+          <p class="footer-text">
+            Escritório de advocacia com atuação técnica em Direito Bancário, revisão de descontos em folha de pagamento e proteção da renda de servidores públicos e beneficiários do INSS.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <span class="footer-links-title">Navegação</span>
+          <a href="#como-funciona">Como funciona a análise</a>
+          <a href="#atuacao">Em quais situações atuamos</a>
+          <a href="#documentos">Documentos para a análise</a>
+          <a href="#breve-relato">Enviar breve relato</a>
+          <a href="#duvidas">Perguntas frequentes</a>
+        </div>
+
+        <div class="footer-links">
+          <span class="footer-links-title">Atendimento</span>
+          <a
+            href="https://wa.me/5564992973416?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20equipe%20da%20R%26D%20Advocacia%20sobre%20margem%20consign%C3%A1vel."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Abrir conversa no WhatsApp
+          </a>
+          <span class="footer-text">Atendimento digital para servidores federais, estaduais, municipais e INSS.</span>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <p><strong>R&amp;D Advocacia · OAB/GO 65292</strong></p>
+        <p>
+          Conteúdo de caráter estritamente informativo e institucional (Provimento nº 205/2021 da OAB). Não somos instituição financeira nem realizamos intermediação ou venda de empréstimos. Cada caso depende da análise da documentação, das provas e da legislação aplicável ao vínculo do interessado.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       BOTAO FLUTUANTE DE WHATSAPP (SEM EXIBIR NUMERO EM TEXTO)
+       ====================================================================== -->
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/5564992973416?text=Ol%C3%A1%2C%20gostaria%20de%20enviar%20meu%20contracheque%20para%20an%C3%A1lise%20da%20margem%20consign%C3%A1vel."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar com R&amp;D Advocacia pelo WhatsApp"
+  >
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+    <span class="whatsapp-float-label">Falar no WhatsApp</span>
+  </a>
+
+  <!-- ======================================================================
+       JAVASCRIPT PURO (MENU MOBILE, ABAS DE VINCULO, CHECKLIST, FAQ, FADE-IN)
+       ====================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      // Ativa estado inicial de animacao apenas quando JS estiver disponivel
+      document.documentElement.classList.add('js-ready');
+
+      /* --------------------------------------------------------------------
+         1. MENU MOBILE
+         -------------------------------------------------------------------- */
+      var menuToggle = document.getElementById('menu-toggle');
+      var navMobile = document.getElementById('nav-mobile');
+
+      if (menuToggle && navMobile) {
+        menuToggle.addEventListener('click', function () {
+          var isOpen = navMobile.classList.toggle('is-open');
+          menuToggle.setAttribute('aria-expanded', String(isOpen));
+          menuToggle.setAttribute('aria-label', isOpen ? 'Fechar menu de navegação' : 'Abrir menu de navegação');
+        });
+
+        // Fecha o menu ao clicar em qualquer link interno
+        navMobile.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            navMobile.classList.remove('is-open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+          });
+        });
+      }
+
+      /* --------------------------------------------------------------------
+         2. PAINEL DE REFERENCIA DE TETOS LEGAIS POR VINCULO
+         -------------------------------------------------------------------- */
+      var vinculosData = {
+        federal: {
+          name: 'Servidores do Executivo Federal',
+          percent: 'Até 45%',
+          breakdown: '35% para empréstimos consignados, somados a 5% exclusivos para cartão de crédito consignado e 5% exclusivos para cartão consignado de benefício. Há também teto global de 70% somando descontos obrigatórios e facultativos.',
+          law: 'Referência: Lei nº 14.509/2022 (art. 2º, parágrafo único, e art. 5º).'
+        },
+        inss: {
+          name: 'Aposentados e Pensionistas do INSS',
+          percent: 'Até 45%',
+          breakdown: '35% para empréstimos consignados, 5% para cartão de crédito consignado (RMC) e 5% para cartão consignado de benefício (RCC). Beneficiários de BPC/LOAS seguem regramento específico.',
+          law: 'Referência: Lei nº 10.820/2003 c/c Lei nº 14.431/2022.'
+        },
+        goias: {
+          name: 'Servidores do Estado de Goiás',
+          percent: 'Até 35%',
+          breakdown: 'Limite de 35% sobre a remuneração total (deduzidas verbas de caráter transitório) para servidores civis, militares, inativos e pensionistas do Poder Executivo estadual. Contratos anteriores à Lei nº 21.665/2022 observavam o teto de 30%.',
+          law: 'Referência: Lei Estadual nº 16.898/2010, alterada pelas Leis nº 21.665/2022 e nº 22.709/2024.'
+        },
+        df: {
+          name: 'Servidores Civis do Distrito Federal',
+          percent: 'Até 40%',
+          breakdown: '35% para empréstimos consignados e 5% reservados para saque e amortização em cartão de crédito consignado, resguardando em todos os casos a garantia ao mínimo existencial.',
+          law: 'Referência: Lei Complementar nº 840/2011, alterada pela LC nº 1.015/2022.'
+        },
+        municipal: {
+          name: 'Servidores Municipais e Outros Estados',
+          percent: 'Conforme estatuto',
+          breakdown: 'Cada município e estado define em lei ou decreto próprio o percentual de margem consignável (frequentemente entre 30% e 40%) e a base de cálculo aplicável ao vínculo.',
+          law: 'Referência: Estatuto dos Servidores e decreto de consignações do ente pagador.'
+        }
+      };
+
+      var tabButtons = document.querySelectorAll('.vinculo-tab');
+      var nameEl = document.getElementById('vinculo-name');
+      var percentEl = document.getElementById('vinculo-percent');
+      var breakdownEl = document.getElementById('vinculo-breakdown');
+      var lawEl = document.getElementById('vinculo-law');
+
+      tabButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var key = btn.getAttribute('data-vinculo');
+          var item = vinculosData[key];
+          if (!item) return;
+
+          tabButtons.forEach(function (other) {
+            other.setAttribute('aria-selected', other === btn ? 'true' : 'false');
+          });
+
+          if (nameEl) nameEl.textContent = item.name;
+          if (percentEl) percentEl.textContent = item.percent;
+          if (breakdownEl) breakdownEl.textContent = item.breakdown;
+          if (lawEl) lawEl.textContent = item.law;
+        });
+      });
+
+      /* --------------------------------------------------------------------
+         3. CHECKLIST INTERATIVO DE DOCUMENTOS (PERSONALIZA LINK DO WHATSAPP)
+         -------------------------------------------------------------------- */
+      var checkboxes = document.querySelectorAll('.doc-checkbox');
+      var countLabel = document.getElementById('docs-count-label');
+      var percentLabel = document.getElementById('docs-percent-label');
+      var progressFill = document.getElementById('docs-progress-fill');
+      var docsCta = document.getElementById('docs-whatsapp-cta');
+      var waBase = 'https://wa.me/5564992973416?text=';
+
+      function updateDocsChecklist() {
+        var total = checkboxes.length;
+        var selected = [];
+
+        checkboxes.forEach(function (cb) {
+          var parentItem = cb.closest('.doc-item');
+          if (cb.checked) {
+            selected.push(cb.value);
+            if (parentItem) parentItem.classList.add('is-checked');
+          } else if (parentItem) {
+            parentItem.classList.remove('is-checked');
+          }
+        });
+
+        var pct = total > 0 ? Math.round((selected.length / total) * 100) : 0;
+        if (countLabel) countLabel.textContent = selected.length + ' de ' + total + ' itens marcados';
+        if (percentLabel) percentLabel.textContent = pct + '%';
+        if (progressFill) progressFill.style.width = pct + '%';
+
+        if (docsCta) {
+          var msg = selected.length > 0
+            ? 'Olá, gostaria de solicitar análise da margem consignável. Já tenho em mãos: ' + selected.join(', ') + '.'
+            : 'Olá, gostaria de enviar minha documentação para análise de margem consignável.';
+          docsCta.setAttribute('href', waBase + encodeURIComponent(msg));
+        }
+      }
+
+      checkboxes.forEach(function (cb) {
+        cb.addEventListener('change', updateDocsChecklist);
+      });
+
+      /* --------------------------------------------------------------------
+         4. ACCORDION ACESSIVEL DE PERGUNTAS FREQUENTES (FAQ)
+         -------------------------------------------------------------------- */
+      var faqButtons = document.querySelectorAll('.faq-question');
+
+      faqButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var expanded = btn.getAttribute('aria-expanded') === 'true';
+          var panelId = btn.getAttribute('aria-controls');
+          var panel = panelId ? document.getElementById(panelId) : null;
+
+          // Fecha os demais itens para manter a leitura limpa
+          faqButtons.forEach(function (otherBtn) {
+            if (otherBtn !== btn) {
+              otherBtn.setAttribute('aria-expanded', 'false');
+              var otherId = otherBtn.getAttribute('aria-controls');
+              var otherPanel = otherId ? document.getElementById(otherId) : null;
+              if (otherPanel) otherPanel.hidden = true;
+            }
+          });
+
+          btn.setAttribute('aria-expanded', String(!expanded));
+          if (panel) panel.hidden = expanded;
+        });
+      });
+
+      /* --------------------------------------------------------------------
+         4B. FORMULARIO DE BREVE RELATO (INTEGRACAO COM E-MAIL AUTOMATIZADO)
+         -------------------------------------------------------------------- */
+      // Endpoint do Google Apps Script conectado ao e-mail rodriguesedantasadvogados@gmail.com:
+      var FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzoO3n8aRn27RguIJSw6zbFrlk0nyRqiLbGF-1EX-0tqTJDIDe541glSSM3H-CgVmU/exec';
+
+      var relatoForm = document.getElementById('relato-form');
+      var relatoStatus = document.getElementById('relato-status');
+      var relatoSubmit = document.getElementById('relato-submit');
+
+      function showFormStatus(type, title, bodyHtml) {
+        if (!relatoStatus) return;
+        relatoStatus.className = 'form-status is-visible ' + (type === 'error' ? 'is-error' : 'is-success');
+        relatoStatus.innerHTML = '<p class="form-status-title">' + title + '</p><div>' + bodyHtml + '</div>';
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      if (relatoForm) {
+        relatoForm.addEventListener('submit', function (event) {
+          event.preventDefault();
+
+          var honeypot = document.getElementById('campo-verificacao');
+          if (honeypot && honeypot.value.trim() !== '') {
+            return;
+          }
+
+          var nome = (document.getElementById('relato-nome').value || '').trim();
+          var email = (document.getElementById('relato-email').value || '').trim();
+          var vinculo = (document.getElementById('relato-vinculo').value || '').trim();
+          var assunto = (document.getElementById('relato-assunto').value || '').trim();
+          var relato = (document.getElementById('relato-texto').value || '').trim();
+
+          if (!nome || !email || !vinculo || !assunto || !relato) {
+            showFormStatus('error', 'Preencha todos os campos obrigatórios.', 'Informe nome, e-mail, vínculo, situação principal e um breve relato para prosseguir.');
+            return;
+          }
+
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            showFormStatus('error', 'E-mail inválido.', 'Confira o endereço de e-mail informado para receber as orientações.');
+            return;
+          }
+
+          var waResumo = 'Olá, enviei meu breve relato pelo site. Meu vínculo é ' + vinculo + ' (' + assunto + ').';
+          var waHref = waBase + encodeURIComponent(waResumo);
+
+          if (!FORM_ENDPOINT) {
+            showFormStatus(
+              'success',
+              'Relato registrado (modo prévia).',
+              'Assim que o e-mail automático for conectado, <strong>' + escapeHtml(nome) + '</strong> receberá uma resposta automática em <strong>' + escapeHtml(email) + '</strong> com as orientações para <strong>' + escapeHtml(vinculo) + '</strong>.' +
+              '<div class="form-status-actions"><a class="btn btn-primary btn-sm" href="' + waHref + '" target="_blank" rel="noopener noreferrer">Se preferir, continuar pelo WhatsApp</a></div>'
+            );
+            relatoForm.reset();
+            return;
+          }
+
+          if (relatoSubmit) {
+            relatoSubmit.disabled = true;
+            relatoSubmit.textContent = 'Enviando relato...';
+          }
+
+          var payload = new URLSearchParams();
+          payload.append('nome', nome);
+          payload.append('email', email);
+          payload.append('vinculo', vinculo);
+          payload.append('assunto', assunto);
+          payload.append('relato', relato);
+          payload.append('website', '');
+
+          // Envio simples (application/x-www-form-urlencoded) compativel com CORS do Google Apps Script
+          fetch(FORM_ENDPOINT, {
+            method: 'POST',
+            body: payload
+          })
+            .then(function (response) {
+              if (!response.ok) throw new Error('Falha no envio');
+              return response.json().catch(function () { return { ok: true }; });
+            })
+            .then(function (data) {
+              if (data && data.ok === false) throw new Error(data.error || 'Falha no envio');
+              showFormStatus(
+                'success',
+                'Relato enviado com sucesso.',
+                'Enviamos uma confirmação inicial para <strong>' + escapeHtml(email) + '</strong> com as orientações sobre os documentos para análise do seu vínculo (' + escapeHtml(vinculo) + ').' +
+                '<div class="form-status-actions"><a class="btn btn-primary btn-sm" href="' + waHref + '" target="_blank" rel="noopener noreferrer">Enviar contracheque pelo WhatsApp</a></div>'
+              );
+              relatoForm.reset();
+            })
+            .catch(function () {
+              showFormStatus(
+                'error',
+                'Não foi possível concluir o envio agora.',
+                'Você pode tentar novamente em instantes ou enviar seu relato diretamente pelo WhatsApp.' +
+                '<div class="form-status-actions"><a class="btn btn-primary btn-sm" href="' + waHref + '" target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a></div>'
+              );
+            })
+            .finally(function () {
+              if (relatoSubmit) {
+                relatoSubmit.disabled = false;
+                relatoSubmit.textContent = 'Enviar breve relato e receber orientações por e-mail';
+              }
+            });
+        });
+      }
+
+      /* --------------------------------------------------------------------
+         5. FADE-IN SUTIL AO ROLAR A PAGINA
+         -------------------------------------------------------------------- */
+      var fadeElements = document.querySelectorAll('.fade-in');
+      var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (prefersReduced || !('IntersectionObserver' in window)) {
+        fadeElements.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      } else {
+        var observer = new IntersectionObserver(
+          function (entries, obs) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
+        );
+
+        fadeElements.forEach(function (el) {
+          observer.observe(el);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
